@@ -3,7 +3,7 @@
 
 ---
 
-## 🧱 HTML5 
+## 🧱 HTML
 
 
 | Tag | Descrição |
